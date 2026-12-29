@@ -9,3 +9,5 @@ __pycache__/
 internal/controlplane/web/node_modules/
 !internal/controlplane/web/dist/
 !internal/controlplane/web/dist/**
+.machinist-install.json
+.machinist-token
